@@ -1,0 +1,53 @@
+product_id, product_name       , category        , supplier_id, supplier_name        , unit_cost_inr, selling_price_inr, avg_lead_time_days, max_lead_time_days, current_stock, warehouse_location
+SKU001    , Electronics Item 01, Electronics     , SUP01      , Apex Global Supply   ,       1779.25,           2900.69,                  5,                  7, 10           , WH-North-Delhi
+SKU002    , Apparel Item 02    , Apparel         , SUP02      , Prime Logistics Co   ,       2746.3 ,           3922.63,                  7,                 10, 10           , WH-South-Bengaluru
+SKU003    , Home Item 03       , Home & Kitchen  , SUP03      , SwiftSource India    ,       3917.87,           5839.37,                  3,                  4, 2            , WH-West-Mumbai
+SKU004    , Office Item 04     , Office Supplies , SUP04      , Metro Wholesale Ltd  ,        395.39,            608.43,                 10,                 14, 182          , WH-West-Mumbai
+SKU005    , Industrial Item 05 , Industrial Tools, SUP05      , Vanguard Distributors,        153.39,            252.62,                  6,                  8, 72           , WH-West-Mumbai
+SKU006    , Electronics Item 06, Electronics     , SUP01      , Apex Global Supply   ,       2432.69,           3461.18,                  5,                  7, 73           , WH-South-Bengaluru
+SKU007    , Apparel Item 07    , Apparel         , SUP02      , Prime Logistics Co   ,       2811.56,           3671.33,                  7,                 10, 15           , WH-South-Bengaluru
+SKU008    , Home Item 08       , Home & Kitchen  , SUP03      , SwiftSource India    ,       2133.9 ,           3337.57,                  3,                  4, 75           , WH-South-Bengaluru
+SKU009    , Office Item 09     , Office Supplies , SUP04      , Metro Wholesale Ltd  ,       4427.05,           6360.37,                 10,                 14, 75           , WH-South-Bengaluru
+SKU010    , Industrial Item 10 , Industrial Tools, SUP05      , Vanguard Distributors,        891.78,           1137.93,                  6,                  8, 156          , WH-North-Delhi
+SKU011    , Electronics Item 11, Electronics     , SUP01      , Apex Global Supply   ,       4350.5 ,           6844.9 ,                  5,                  7, 33           , WH-West-Mumbai
+SKU012    , Apparel Item 12    , Apparel         , SUP02      , Prime Logistics Co   ,        574.87,            875.93,                  7,                 10, -14          , WH-South-Bengaluru
+SKU013    , Home Item 13       , Home & Kitchen  , SUP03      , SwiftSource India    ,       2803.49,           4438.7 ,                  3,                  4, 59           , WH-West-Mumbai
+SKU014    , Office Item 14     , Office Supplies , SUP04      , Metro Wholesale Ltd  ,       1851.11,           2448.82,                 10,                 14, 3            , WH-West-Mumbai
+SKU015    , Industrial Item 15 , Industrial Tools, SUP05      , Vanguard Distributors,       1999.43,           2665.59,                  6,                  8, 28           , WH-West-Mumbai
+SKU016    , Electronics Item 16, Electronics     , SUP01      , Apex Global Supply   ,        286.21,            454.19,                  5,                  7, 68           , WH-West-Mumbai
+SKU017    , Apparel Item 17    , Apparel         , SUP02      , Prime Logistics Co   ,       1868.9 ,           3028.86,                  7,                 10, 119          , WH-South-Bengaluru
+SKU018    , Home Item 18       , Home & Kitchen  , SUP03      , SwiftSource India    ,        534.94,            710.61,                  3,                  4, 101          , WH-North-Delhi
+SKU019    , Office Item 19     , Office Supplies , SUP04      , Metro Wholesale Ltd  ,       1840.75,           2500.73,                 10,                 14, 77           , WH-West-Mumbai
+SKU020    , Industrial Item 20 , Industrial Tools, SUP05      , Vanguard Distributors,       4348.86,           6492.04,                  6,                  8, 65           , WH-North-Delhi
+SKU021    , Electronics Item 21, Electronics     , SUP01      , Apex Global Supply   ,       3639.56,           4657.98,                  5,                  7, 6            , WH-North-Delhi
+SKU022    , Apparel Item 22    , Apparel         , SUP02      , Prime Logistics Co   ,       3509.26,           4665.51,                  7,                 10, 240          , WH-South-Bengaluru
+SKU023    , Home Item 23       , Home & Kitchen  , SUP03      , SwiftSource India    ,       3697.26,           5666.95,                  3,                  4, 187          , WH-South-Bengaluru
+SKU024    , Office Item 24     , Office Supplies , SUP04      , Metro Wholesale Ltd  ,       3505.03,           4485.1 ,                 10,                 14, 65           , WH-South-Bengaluru
+SKU025    , Industrial Item 25 , Industrial Tools, SUP05      , Vanguard Distributors,       3847.67,           5501.32,                  6,                  8, 0            , WH-South-Bengaluru
+SKU026    , Electronics Item 26, Electronics     , SUP01      , Apex Global Supply   ,       1502.77,           2073.93,                  5,                  7, 123          , WH-West-Mumbai
+SKU027    , Apparel Item 27    , Apparel         , SUP02      , Prime Logistics Co   ,       4009.38,           5769.04,                  7,                 10, 125          , WH-South-Bengaluru
+SKU028    , Home Item 28       , Home & Kitchen  , SUP03      , SwiftSource India    ,       3252.61,           5055.58,                  3,                  4, 242          , WH-South-Bengaluru
+SKU029    , Office Item 29     , Office Supplies , SUP04      , Metro Wholesale Ltd  ,       3503.71,           5071.68,                 10,                 14, -11          , WH-South-Bengaluru
+SKU030    , Industrial Item 30 , Industrial Tools, SUP05      , Vanguard Distributors,       2009.8 ,           2532.68,                  6,                  8, 229          , WH-South-Bengaluru
+SKU031    , Electronics Item 31, Electronics     , SUP01      , Apex Global Supply   ,        286.72,            431.39,                  5,                  7, 76           , WH-North-Delhi
+SKU032    , Apparel Item 32    , Apparel         , SUP02      , Prime Logistics Co   ,       2362.28,           3810.42,                  7,                 10, 175          , WH-South-Bengaluru
+SKU033    , Home Item 33       , Home & Kitchen  , SUP03      , SwiftSource India    ,       1935.17,           3003.81,                  3,                  4, 75           , WH-North-Delhi
+SKU034    , Office Item 34     , Office Supplies , SUP04      , Metro Wholesale Ltd  ,        484.86,            662.27,                 10,                 14, 110          , WH-West-Mumbai
+SKU035    , Industrial Item 35 , Industrial Tools, SUP05      , Vanguard Distributors,       2865.94,           3921.33,                  6,                  8, 158          , WH-West-Mumbai
+SKU036    , Electronics Item 36, Electronics     , SUP01      , Apex Global Supply   ,       3992.27,           5508.29,                  5,                  7, 116          , WH-North-Delhi
+SKU037    , Apparel Item 37    , Apparel         , SUP02      , Prime Logistics Co   ,       1533.32,           1984.15,                  7,                 10, 145          , WH-South-Bengaluru
+SKU038    , Home Item 38       , Home & Kitchen  , SUP03      , SwiftSource India    ,       2007.92,           3166.9 ,                  3,                  4, 8            , WH-South-Bengaluru
+SKU039    , Office Item 39     , Office Supplies , SUP04      , Metro Wholesale Ltd  ,        180.24,            262.12,                 10,                 14, 161          , WH-West-Mumbai
+SKU040    , Industrial Item 40 , Industrial Tools, SUP05      , Vanguard Distributors,       1116.17,           1448.73,                  6,                  8, 196          , WH-South-Bengaluru
+SKU041    , Electronics Item 41, Electronics     , SUP01      , Apex Global Supply   ,        882.07,           1179.77,                  5,                  7, 240          , WH-North-Delhi
+SKU042    , Apparel Item 42    , Apparel         , SUP02      , Prime Logistics Co   ,       1906.69,           2432.85,                  7,                 10, 11           , WH-West-Mumbai
+SKU043    , Home Item 43       , Home & Kitchen  , SUP03      , SwiftSource India    ,       3178.92,           4879.35,                  3,                  4, 125          , WH-North-Delhi
+SKU044    , Office Item 44     , Office Supplies , SUP04      , Metro Wholesale Ltd  ,       4490.17,           6091.87,                 10,                 14, 26           , WH-West-Mumbai
+SKU045    , Industrial Item 45 , Industrial Tools, SUP05      , Vanguard Distributors,       1938.01,           2448.13,                  6,                  8, 248          , WH-North-Delhi
+SKU046    , Electronics Item 46, Electronics     , SUP01      , Apex Global Supply   ,       2909.43,           4428.97,                  5,                  7, 77           , WH-West-Mumbai
+SKU047    , Apparel Item 47    , Apparel         , SUP02      , Prime Logistics Co   ,       4437.58,           5976.63,                  7,                 10, 3            , WH-South-Bengaluru
+SKU048    , Home Item 48       , Home & Kitchen  , SUP03      , SwiftSource India    ,       3463.05,           4657.99,                  3,                  4, 62           , WH-North-Delhi
+SKU049    , Office Item 49     , Office Supplies , SUP04      , Metro Wholesale Ltd  ,       2900.53,           4360.69,                 10,                 14, 163          , WH-South-Bengaluru
+SKU050    , Industrial Item 50 , Industrial Tools, SUP05      , Vanguard Distributors,        542.76,            859.8 ,                  6,                  8, 148          , WH-South-Bengaluru
+SKU003    , Home Item 03       , Home & Kitchen  , SUP03      , SwiftSource India    ,       3917.87,           5839.37,                  3,                  4, 2            , WH-West-Mumbai
+SKU011    , Electronics Item 11, Electronics     , SUP01      , Apex Global Supply   ,       4350.5 ,           6844.9 ,                  5,                  7, 33           , WH-West-Mumbai
